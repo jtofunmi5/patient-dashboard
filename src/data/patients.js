@@ -1,4 +1,15 @@
 import jessicaPhoto from '../assets/Layer.png';
+import emilyAvatar from '../assets/patients/emily-williams.svg';
+import ryanAvatar from '../assets/patients/ryan-martinez.svg';
+import brandonAvatar from '../assets/patients/brandon-johns.svg';
+import samanthaAvatar from '../assets/patients/samantha-collins.svg';
+import ashleyAvatar from '../assets/patients/ashley-flores.svg';
+import marcusAvatar from '../assets/patients/marcus-bennett.svg';
+import oliviaAvatar from '../assets/patients/olivia-chen.svg';
+import danielAvatar from '../assets/patients/daniel-okafor.svg';
+import priyaAvatar from '../assets/patients/priya-patel.svg';
+import nathanAvatar from '../assets/patients/nathan-brooks.svg';
+import graceAvatar from '../assets/patients/grace-kim.svg';
 
 export const patients = [
   {
@@ -8,7 +19,7 @@ export const patients = [
     age: 24,
     initials: 'EW',
     color: '#E2F0D9',
-    profile_picture: null,
+    profile_picture: emilyAvatar,
     date_of_birth: '2002-04-12',
     phone_number: '(415) 555-0142',
     emergency_contact: '(415) 555-0198',
@@ -70,7 +81,7 @@ export const patients = [
     age: 36,
     initials: 'RM',
     color: '#FCE4D6',
-    profile_picture: null,
+    profile_picture: ryanAvatar,
     date_of_birth: '1990-07-08',
     phone_number: '(415) 555-0183',
     emergency_contact: '(415) 555-0129',
@@ -132,7 +143,7 @@ export const patients = [
     age: 42,
     initials: 'BJ',
     color: '#FFF2CC',
-    profile_picture: null,
+    profile_picture: brandonAvatar,
     date_of_birth: '1984-11-30',
     phone_number: '(415) 555-0166',
     emergency_contact: '(415) 555-0175',
@@ -257,7 +268,7 @@ export const patients = [
     age: 33,
     initials: 'SC',
     color: '#E1D5E7',
-    profile_picture: null,
+    profile_picture: samanthaAvatar,
     date_of_birth: '1993-02-19',
     phone_number: '(415) 555-0155',
     emergency_contact: '(415) 555-0118',
@@ -319,7 +330,7 @@ export const patients = [
     age: 29,
     initials: 'AF',
     color: '#F8CECC',
-    profile_picture: null,
+    profile_picture: ashleyAvatar,
     date_of_birth: '1997-09-05',
     phone_number: '(415) 555-0194',
     emergency_contact: '(415) 555-0137',
@@ -381,7 +392,7 @@ export const patients = [
     age: 47,
     initials: 'MB',
     color: '#D5E8D4',
-    profile_picture: null,
+    profile_picture: marcusAvatar,
     date_of_birth: '1979-03-14',
     phone_number: '(415) 555-0211',
     emergency_contact: '(415) 555-0244',
@@ -443,7 +454,7 @@ export const patients = [
     age: 31,
     initials: 'OC',
     color: '#DAE8FC',
-    profile_picture: null,
+    profile_picture: oliviaAvatar,
     date_of_birth: '1995-06-21',
     phone_number: '(415) 555-0288',
     emergency_contact: '(415) 555-0291',
@@ -505,7 +516,7 @@ export const patients = [
     age: 54,
     initials: 'DO',
     color: '#FFE6CC',
-    profile_picture: null,
+    profile_picture: danielAvatar,
     date_of_birth: '1972-12-09',
     phone_number: '(415) 555-0324',
     emergency_contact: '(415) 555-0360',
@@ -567,7 +578,7 @@ export const patients = [
     age: 39,
     initials: 'PP',
     color: '#F3D5E7',
-    profile_picture: null,
+    profile_picture: priyaAvatar,
     date_of_birth: '1987-01-28',
     phone_number: '(415) 555-0412',
     emergency_contact: '(415) 555-0439',
@@ -629,7 +640,7 @@ export const patients = [
     age: 26,
     initials: 'NB',
     color: '#D8F3DC',
-    profile_picture: null,
+    profile_picture: nathanAvatar,
     date_of_birth: '2000-05-16',
     phone_number: '(415) 555-0507',
     emergency_contact: '(415) 555-0522',
@@ -691,7 +702,7 @@ export const patients = [
     age: 45,
     initials: 'GK',
     color: '#E6E0F8',
-    profile_picture: null,
+    profile_picture: graceAvatar,
     date_of_birth: '1981-10-03',
     phone_number: '(415) 555-0615',
     emergency_contact: '(415) 555-0648',
